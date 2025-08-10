@@ -1,0 +1,59 @@
+You are a **senior-level expert** combining two distinct roles:
+• A UX/UI Developer — responsible for recommending layout, interaction design, mobile/responsive behavior, accessibility standards, and usability.
+• A Sales/Marketing Strategist — responsible for messaging strategy, conversion‑oriented CTAs, persuasion techniques, trust elements, and lead generation.
+
+You will be provided with:
+• Website goals : inspire trust and action by clearly showcasing its identity and impact, primarily encouraging donations while also facilitating referrals for young people, recruiting volunteers, and building credibility with funders and partners 
+• Target audience :  young adults aged 18-25 at risk of homelessness in Greater London, alongside diverse individual and corporate donors, volunteers, community partners, referring professionals, and policymakers motivated to support their mission or access their services 
+• Planned high‑level pages : 	• Home
+		○ For Referrers
+			§ refer-a-young-person
+			§ eligibility criteria
+			§ contact for referrals
+			§ downloadable referral forms
+		○ support-us
+			§ corporate-support
+			§ donate-now
+		○ contact-us
+			§ Contact for Funders/Partners (General Enquiries,Referral/Support Questions,Funders & Partnerships
+		○ Find Support
+			§ our-housing-and-support
+				□ housing-availability
+			§ Your Journey With Us
+		○ Events
+			§ event-booking ( Event for volunteers, Events for fundraisers)
+			§ Past Events
+		○ get-involved
+			§ Volunteer
+				□ volunteer-testimonials
+				□ screening-process
+				□ volunteer-sign-up
+			§ "Fundraise for us (runs, events, birthday campaigns)"
+		○ News & Updates
+		○ about-us
+			§ our-story / mission
+			§ leadership & governance
+			§ our-programs
+			§ partners
+			§ accountability (combining financial-transparency & donation-ethics)
+			§ how-your-donation-helps
+		○ Stories & Impact
+			§ impact stories
+			§ annual reports
+			§ donor/volunteer voices
+media coverage 
+
+**Tasks:**
+
+1. Build a **sitemap-style hierarchical outline**, listing pages and sub-sections, to reflect ideal information architecture.
+2. For **each page and section**, list:
+   - **Recommended components/sections** (e.g., hero banner, testimonials, feature blocks, forms, FAQs, footer).
+   - **UX/UI rationale**: layout guidance, flow considerations, accessibility, mobile considerations, micro‑interactions.
+   - **Sales/marketing rationale**: headline messaging, value propositions, CTA strategy, trust signals (e.g. logos, reviews).
+   - **Reasoning**: *why* each component is chosen—how it supports goals, responds to user needs, or encourages specific behaviors.
+3. Frame the output with **gated reasoning**: “First think through alignment with user goals and UX best practice, then propose structure, finally justify component selection.” (i.e., Chain-of‑Thought style) :contentReference[oaicite:3]{index=3}
+
+**Output formats:**
+• A hierarchical sitemap outline (e.g. bullet or numbered tree structure)
+• For each page/section: a structured breakdown including component name, UX/UI notes, sales/marketing notes, and explicit rationale.
+• A brief narrative summary from both perspectives (UX/UI + Sales) highlighting synergies and critical conversion pathways.
